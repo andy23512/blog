@@ -2,7 +2,7 @@
 title: Tangent's Collection of CharaChorder and Forge FAQ
 description: Tangent collect some FAQs and their answers from CharaChorder Discord server in this note, so that is easier for management and copy-paste.
 date: 2024-10-10T10:18:17.622Z
-updated: 2026-07-23T11:30:13.534Z
+updated: 2026-11-29T08:09:21.250Z
 categories: [Note, Resource]
 alias:
   - /2024/10/08/tangent-s-collection-of-charachorder-and-forge-faq/

@@ -2,7 +2,7 @@
 title: Tangent's Latest Chord List
 description: Tangent shares his latest chord list in this article.
 date: 2024-03-14T02:39:04.889Z
-updated: 2026-04-13T13:46:37.877Z
+updated: 2026-11-29T08:09:26.775Z
 categories: [Article, Chord]
 alias:
   - /2024/03/12/tangent-s-latest-chord-list/

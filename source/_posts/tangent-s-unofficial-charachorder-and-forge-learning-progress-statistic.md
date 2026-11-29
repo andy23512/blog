@@ -1,8 +1,8 @@
 ---
 title: Tangent's Unofficial CharaChorder and Forge Learning Progress Statistic
-description: This note is about the learning progress (typing speed over time) statistic that Tangent collects from the share-your-progress channel at CharaChorder Discord server. 
+description: This note is about the learning progress (typing speed over time) statistic that Tangent collects from the share-your-progress channel at CharaChorder Discord server.
 date: 2025-01-19T15:23:56.553Z
-updated: 2026-01-14T14:44:50.220Z
+updated: 2026-11-29T08:09:42.881Z
 categories: [Note, Statistic]
 alias:
   - /2025/01/17/tangent-s-unofficial-charachorder-and-forge-learning-progress-statistic/

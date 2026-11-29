@@ -2,7 +2,7 @@
 title: Tangent's Usages of Chording
 description: In this note, Tangent explains his several usages of chording, including Bopomofo chords and CharaChorder chords, and how he prevents the conflict between them.
 date: 2024-11-13T15:47:44.105Z
-updated: 2026-11-13T12:51:29.503Z
+updated: 2026-11-29T08:08:56.591Z
 categories: [Article, Chord]
 alias:
   - /2024/11/11/tangent-s-usages-of-chording/

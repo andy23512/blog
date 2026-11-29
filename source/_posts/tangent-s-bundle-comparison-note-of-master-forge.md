@@ -2,7 +2,7 @@
 title: Tangent's Bundle Comparison Note of Master Forge
 description: Tangent collect and compare the content of the Master Forge bundles across different phases.
 date: 2024-10-10T10:59:04.561Z
-updated: 2026-08-21T01:52:33.862Z
+updated: 2026-11-29T08:09:17.247Z
 categories: [Note, Comparison]
 alias:
   - /2024/10/08/tangent-s-bundle-comparison-note-of-master-forge/

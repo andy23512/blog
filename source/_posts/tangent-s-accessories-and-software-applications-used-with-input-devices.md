@@ -2,7 +2,7 @@
 title: Tangent's Accessories and Software Applications used with input devices
 description: Tangent shares the accessories and the software applications he uses with his input devices, including keyboards and CharaChorder devices.
 date: 2024-12-24T16:25:20.667Z
-updated: 2026-03-23T11:09:00.503Z
+updated: 2026-11-29T08:09:34.853Z
 categories: [Article, Other]
 alias:
   - /2024/12/23/tangent-s-accessories-and-software-applications-used-with-input-devices/

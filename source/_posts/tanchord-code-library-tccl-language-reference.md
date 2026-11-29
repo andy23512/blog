@@ -2,7 +2,7 @@
 title: TanChord Code Library (TCCL) language reference
 description: This is a language reference for TanChord Code Library (TCCL), a language used in TanChord Code editor to describe a chord library.
 date: 2025-11-23T06:46:11.677Z
-updated: 2025-11-25T10:03:24.560Z
+updated: 2026-11-29T08:09:54.138Z
 categories: [Article, Creation]
 alias:
   - /2025/11/21/tanchord-code-library-tccl-language-reference/

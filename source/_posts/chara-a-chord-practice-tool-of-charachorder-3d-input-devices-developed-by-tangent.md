@@ -2,7 +2,7 @@
 title: Chara - a chord practice tool of CharaChorder 3D input devices developed by Tangent
 description: Tangent introduces Chara, the unofficial chord practice tool for CharaChorder 3D input devices that he developed, in this article.
 date: 2026-06-22T00:47:21.055Z
-updated: 2026-10-03T10:18:47.206Z
+updated: 2026-11-29T08:09:07.636Z
 categories: [Article, Creation]
 alias:
   - /2026/06/20/chara-a-chord-practice-tool-of-charachorder-3d-input-devices-developed-by-tangent/

@@ -2,7 +2,7 @@
 title: Tangent's Latest Layout on CharaChorder One, CharaChorder Two and Master Forge
 description: Tangent explains his latest layout on CharaChorder One, CharaChorder Two and Master Forge in this article.
 date: 2024-11-03T01:08:44.871Z
-updated: 2026-11-09T03:18:17.583Z
+updated: 2026-11-29T08:09:03.583Z
 categories: [Article, Layout]
 alias:
   - /2024/11/01/tangent-s-latest-layout-on-charachorder-one-charachorder-two-and-master-forge/

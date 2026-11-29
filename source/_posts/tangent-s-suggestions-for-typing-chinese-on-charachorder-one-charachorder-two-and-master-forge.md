@@ -2,7 +2,7 @@
 title: Tangent's suggestions for typing Chinese on CharaChorder One, CharaChorder Two and Master Forge
 description: Tangent shares his suggestions for typing Chinese on CharaChorder One, CharaChorder Two and Master Forge.
 date: 2024-07-16T09:53:09.745Z
-updated: 2026-11-28T08:20:39.529Z
+updated: 2026-11-29T08:06:25.731Z
 categories: [Article, Language]
 alias:
   - /2024/07/14/tangent-s-suggestions-for-typing-chinese-on-charachorder-one-charachorder-two-and-master-forge/
@@ -16,7 +16,7 @@ otherLanguages:
     path: https://andy23512.github.io/blog-zh-tw/tangent-對在-charachorder-one、charachorder-two-或-master-forge-上打中文的建議/
   - text: 日本語
     lang: ja
-    path: https://andy23512.github.io/blog-ja/tangent-による-charachorder-one・charachorder-two・master-forge-での中国語や台湾国語入力のおすすめ/
+    path: https://andy23512.github.io/blog-ja/tangent-による-charachorder-one・charachorder-two・master-forge-での中国語入力のおすすめ/
 hackMDUrl: https://hackmd.io/@andy23512/Hy0-7a7dA
 ---
 ## TL;DR

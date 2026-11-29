@@ -2,7 +2,7 @@
 title: Tangent's Unofficial Master Forge Fulfillment Statistic
 description: Tangent collects the fulfillment statistic of Master Forge in this note.
 date: 2025-01-06T16:34:12.587Z
-updated: 2025-02-17T12:50:22.655Z
+updated: 2026-11-29T08:14:18.857Z
 categories: [Note, Statistic]
 alias:
   - /2025/01/05/tangent-s-unofficial-master-forge-fulfillment-statistic/

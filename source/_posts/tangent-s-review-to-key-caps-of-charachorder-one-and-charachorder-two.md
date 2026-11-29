@@ -2,7 +2,7 @@
 title: Tangent's Review to Key Caps of CharaChorder One and CharaChorder Two
 description: Tangent shares his review of the key caps of CharaChorder One and CharaChorder Two.
 date: 2025-07-12T09:55:35.625Z
-updated: 2025-11-26T11:17:30.253Z
+updated: 2026-11-29T08:09:52.183Z
 categories: [Article, Experience]
 alias:
   - /2025/07/10/tangent-s-review-to-key-caps-of-charachorder-one-and-charachorder-two/

@@ -2,7 +2,7 @@
 title: Tangent's Introduction to Bopomofo Chord
 description: Tangent explains what is Bopomofo Chord in this article.
 date: 2024-09-14T00:50:39.253Z
-updated: 2026-11-28T07:54:57.326Z
+updated: 2026-11-29T08:06:27.368Z
 categories: [Article, Language]
 alias:
   - /2024/09/12/tangent-s-introduction-to-bopomofo-chord/

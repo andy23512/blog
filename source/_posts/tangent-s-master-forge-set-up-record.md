@@ -2,7 +2,7 @@
 title: Tangent's Master Forge Set-up Record
 description: Tangent records how he set up his Master Forge in this note.
 date: 2025-03-13T13:24:18.461Z
-updated: 2025-04-15T13:21:09.675Z
+updated: 2026-11-29T08:14:14.817Z
 categories: [Article, Experience]
 alias:
   - /2025/03/11/tangent-s-master-forge-set-up-record/

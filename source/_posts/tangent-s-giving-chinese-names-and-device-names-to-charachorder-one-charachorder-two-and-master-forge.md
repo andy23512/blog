@@ -2,7 +2,7 @@
 title: Tangent's giving Chinese names and device names to CharaChorder One, CharaChorder Two, and Master Forge
 description: Tangent talks about the English and Chinese names he gives to CharaChorder One, CharaChorder Two and Master Forge.
 date: 2024-07-26T04:33:11.558Z
-updated: 2026-03-28T10:27:13.659Z
+updated: 2026-11-29T08:09:30.993Z
 categories: [Article, Creation]
 alias:
   - /2024/07/24/tangent-s-giving-chinese-names-and-device-names-to-charachorder-one-charachorder-two-and-master-forge/
@@ -16,7 +16,7 @@ otherLanguages:
     path: https://andy23512.github.io/blog-zh-tw/tangent-為-charachorder-one、charachorder-two-和-master-forge-取名字/
   - text: 日本語
     lang: ja
-    path: https://andy23512.github.io/blog-ja/tangent-による-charachorder-one・charachorder-two・master-forge-への台湾国語名とデバイス名の命名/
+    path: https://andy23512.github.io/blog-ja/tangent-による-charachorder-one・charachorder-two・master-forge-への中国語名とデバイス名の命名/
 hackMDUrl: https://hackmd.io/@andy23512/SJlMDilFA
 ---
 ## Preface

@@ -2,7 +2,7 @@
 title: Tangent's Review to Master Forge
 description: Tangent shares his review to Master Forge in this article.
 date: 2025-07-13T04:14:28.593Z
-updated: 2026-01-28T00:25:21.654Z
+updated: 2026-11-29T08:09:37.134Z
 categories: [Article, Experience]
 alias:
   - /2025/07/11/tangent-s-review-to-master-forge/

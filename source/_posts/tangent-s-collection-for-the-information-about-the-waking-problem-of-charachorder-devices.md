@@ -2,7 +2,7 @@
 title: Tangent's collection for the information about the waking problem of CharaChorder devices
 description: Tangent collection the information about the waking problem of CharaChorder devices in this note.
 date: 2025-12-29T05:15:49.933Z
-updated: 2026-01-01T11:49:44.047Z
+updated: 2026-11-29T08:09:46.931Z
 categories: [Note, Resource]
 alias:
   - /2025/12/27/tangent-s-collection-for-the-information-about-the-waking-problem-of-charachorder-devices/

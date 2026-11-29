@@ -2,7 +2,7 @@
 title: CC Extensions - unofficial extensions that display the layout of CharaChorder input devices on typing websites
 description: Tangent introduces CC Extensions, a set of unofficial browser extensions he developed. They can display the layout of CharaChorder input devices on Keybr, Monkeytype and 10FastFingers.
 date: 2025-10-19T10:02:03.861Z
-updated: 2026-11-28T07:17:30.612Z
+updated: 2026-11-29T08:08:32.521Z
 categories: [Article, Creation]
 alias:
   - /2025/10/17/cc-extensions-unofficial-extensions-that-display-the-layout-of-charachorder-input-devices-on-typing-websites/

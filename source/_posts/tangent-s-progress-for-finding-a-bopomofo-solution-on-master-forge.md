@@ -1,8 +1,8 @@
 ---
-title: Tangent's progress for finding a Bopomofo solution on Master Forge 
+title: Tangent's progress for finding a Bopomofo solution on Master Forge
 description: Tangent shares his progress for finding ways to use Bopomofo input method on Master Forge in this article.
 date: 2024-03-28T15:10:24.828Z
-updated: 2026-11-28T04:48:13.557Z
+updated: 2026-11-29T08:08:36.635Z
 categories: [Article, Layout]
 alias:
   - /2024/03/26/tangent-s-progress-for-finding-a-bopomofo-solution-on-master-forge/

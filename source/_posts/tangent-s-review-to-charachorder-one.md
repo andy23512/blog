@@ -2,7 +2,7 @@
 title: Tangent's Review to CharaChorder One
 description: Tangent reviews the benefits or drawbacks of CC1 under his near-two-year experiences with CC1.
 date: 2024-08-05T15:13:26.626Z
-updated: 2025-07-13T04:35:36.092Z
+updated: 2026-11-29T08:14:11.018Z
 categories: [Article, Experience]
 alias:
   - /2024/08/03/tangent-s-review-to-charachorder-one/

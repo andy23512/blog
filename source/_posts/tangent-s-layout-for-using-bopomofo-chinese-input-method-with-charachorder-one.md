@@ -2,7 +2,7 @@
 title: Tangent's layout for using Bopomofo Chinese input method with CharaChorder One
 description: Tangent shares the layout he designed for using Bopomofo Chinese input method on CharaChorder One in this article.
 date: 2023-05-07T16:27:01.862Z
-updated: 2026-11-13T12:48:53.925Z
+updated: 2026-11-29T08:08:58.762Z
 categories: [Article, Layout]
 alias:
   - /2023/05/06/tangent-s-layout-for-using-bopomofo-chinese-input-method-with-charachorder-one/

@@ -2,7 +2,7 @@
 title: Tangent's Unofficial Spec Comparison Note of CharaChorder Devices, Master Forge and Svalboard
 description: Tangent collects the specs of CharaChorder devices, Master Forge, and Svalboard in this unofficial note for comparing them.
 date: 2024-10-20T12:48:20.585Z
-updated: 2026-09-05T09:54:39.596Z
+updated: 2026-11-29T08:09:13.954Z
 categories: [Note, Comparison]
 alias:
   - /2024/10/18/tangent-s-unofficial-spec-comparison-note-of-charachorder-devices-master-forge-and-svalboard/
