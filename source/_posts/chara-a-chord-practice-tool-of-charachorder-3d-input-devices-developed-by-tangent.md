@@ -11,10 +11,10 @@ alias:
   - /2026/06/23/chara-a-chord-practice-tool-of-charachorder-3d-input-devices-developed-by-tangent/
   - /2026/06/24/chara-a-chord-practice-tool-of-charachorder-3d-input-devices-developed-by-tangent/
 otherLanguages:
-  - text: 繁體中文版
+  - text: 繁體中文
     lang: zh-TW
     path: https://andy23512.github.io/blog-zh-tw/chara-常陳四-tangent-所開發的-charachorder-3d-輸入裝置和弦練習工具/
-  - text: 日本語版
+  - text: 日本語
     lang: ja
     path: https://andy23512.github.io/blog-ja/chara-カラ-tangent-が開発した-charachorder-3d-入力デバイス向けの和音練習ツール/
 hackMDUrl: https://hackmd.io/@andy23512/SkWQUWUGMg

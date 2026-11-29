@@ -13,13 +13,13 @@ export const siteConfig = {
   otherLanguages: [
     {
       lang: "zh-TW",
-      text: "繁體中文版",
+      text: "繁體中文",
       baseUrl: "https://andy23512.github.io/blog-zh-tw/",
       noteTableColumn: 4,
     },
     {
       lang: "ja",
-      text: "日本語版",
+      text: "日本語",
       baseUrl: "https://andy23512.github.io/blog-ja/",
       noteTableColumn: 5,
     },

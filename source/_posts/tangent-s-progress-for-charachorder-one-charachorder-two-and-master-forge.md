@@ -11,10 +11,10 @@ alias:
   - /2023/06/04/tangent-s-progress-for-charachorder-one-charachorder-two-and-master-forge/
   - /2023/06/05/tangent-s-progress-for-charachorder-one-charachorder-two-and-master-forge/
 otherLanguages:
-  - text: 繁體中文版
+  - text: 繁體中文
     lang: zh-TW
     path: https://andy23512.github.io/blog-zh-tw/tangent-的-charachorder-one、charachorder-two-和-master-forge-使用歷程/
-  - text: 日本語版
+  - text: 日本語
     lang: ja
     path: https://andy23512.github.io/blog-ja/tangent-の-charachorder-one・charachorder-two・master-forge-体験記/
 hackMDUrl: https://hackmd.io/@andy23512/BkUQx7uU2

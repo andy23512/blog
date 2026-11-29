@@ -11,10 +11,10 @@ alias:
   - /2024/12/26/tangent-s-accessories-and-software-applications-used-with-input-devices/
   - /2024/12/27/tangent-s-accessories-and-software-applications-used-with-input-devices/
 otherLanguages:
-  - text: 繁體中文版
+  - text: 繁體中文
     lang: zh-TW
     path: https://andy23512.github.io/blog-zh-tw/tangent-的輸入裝置周邊配件和軟體應用程式/
-  - text: 日本語版
+  - text: 日本語
     lang: ja
     path: https://andy23512.github.io/blog-ja/tangent-が入力デバイスと併用しているアクセサリーとソフトウェア/
 hackMDUrl: https://hackmd.io/@andy23512/HyY_ewOByl

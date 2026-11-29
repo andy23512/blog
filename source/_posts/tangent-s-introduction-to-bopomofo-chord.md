@@ -11,10 +11,10 @@ alias:
   - /2024/09/15/tangent-s-introduction-to-bopomofo-chord/
   - /2024/09/16/tangent-s-introduction-to-bopomofo-chord/
 otherLanguages:
-  - text: 繁體中文版
+  - text: 繁體中文
     lang: zh-TW
     path: https://andy23512.github.io/blog-zh-tw/tangent-對注音和弦的介紹/
-  - text: 日本語版
+  - text: 日本語
     lang: ja
     path: https://andy23512.github.io/blog-ja/tangent-による注音和音紹介/
 hackMDUrl: https://hackmd.io/@andy23512/rywyCLGa0

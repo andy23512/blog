@@ -11,10 +11,10 @@ alias:
   - /2023/05/09/tangent-s-layout-for-using-bopomofo-chinese-input-method-with-charachorder-one/
   - /2023/05/10/tangent-s-layout-for-using-bopomofo-chinese-input-method-with-charachorder-one/
 otherLanguages:
-  - text: 繁體中文版
+  - text: 繁體中文
     lang: zh-TW
     path: https://andy23512.github.io/blog-zh-tw/tangent-在-charachorder-one-上的注音輸入鍵盤佈局/
-  - text: 日本語版
+  - text: 日本語
     lang: ja
     path: https://andy23512.github.io/blog-ja/charachorder-one-で注音入力を行うための-tangent-のレイアウト/
 hackMDUrl: https://hackmd.io/@andy23512/HJRUbUH4n

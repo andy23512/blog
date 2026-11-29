@@ -11,10 +11,10 @@ alias:
   - /2025/11/24/tanchord-code-library-tccl-language-reference/
   - /2025/11/25/tanchord-code-library-tccl-language-reference/
 otherLanguages:
-  - text: 繁體中文版
+  - text: 繁體中文
     lang: zh-TW
     path: https://andy23512.github.io/blog-zh-tw/tanchord-code-library-tccl-語言參考文件/
-  - text: 日本語版
+  - text: 日本語
     lang: ja
     path: https://andy23512.github.io/blog-ja/tanchord-code-library-tccl-言語リファレンス/
 hackMDUrl: https://hackmd.io/@andy23512/B13nameb-e

@@ -126,7 +126,7 @@ sitemap:
 
 # Strings used by the templates under source/_data
 custom_text:
-  hackmd_note: HackMD Note
+  hackmd_note: HackMD
 
 feed:
   type: atom
