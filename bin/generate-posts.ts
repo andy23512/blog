@@ -6,6 +6,7 @@ import { NoteTableEntry } from "../model/note-table-entry.model.js";
 import { siteConfig } from "../site.config.js";
 import { normalizeHeadings } from "../util/normalize-headings.js";
 import { slugify } from "../util/slugify.js";
+import { stripFrontmatter } from "../util/strip-frontmatter.js";
 
 function replaceNoteUrl(
   noteContent: string,
@@ -132,7 +133,7 @@ ${otherLanguages
 hackMDUrl: ${note.publishLink}
 ---
 ${replaceNoteUrl(
-  normalizeHeadings(note.content.replaceAll(/\[TOC\]\s*\n/g, ""))
+  normalizeHeadings(stripFrontmatter(note.content).replaceAll(/\[TOC\]\s*\n/g, ""))
     .replaceAll(
       /:::spoiler (.*)\n([\S\s]*?):::/g,
       '{% collapsecard "$1" %}$2{% endcollapsecard %}',
