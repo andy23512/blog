@@ -14,6 +14,9 @@ otherLanguages:
   - text: 繁體中文版
     lang: zh-TW
     path: https://andy23512.github.io/blog-zh-tw/tangent-的-master-forge-設置紀錄/
+  - text: 日本語版
+    lang: ja
+    path: https://andy23512.github.io/blog-ja/tangent-の-master-forge-セットアップ記録/
 hackMDUrl: https://hackmd.io/@andy23512/r1ct2Ix3Jx
 ---
 ## Out of the Box (==Pre-Kickstarter Pre-Order==)

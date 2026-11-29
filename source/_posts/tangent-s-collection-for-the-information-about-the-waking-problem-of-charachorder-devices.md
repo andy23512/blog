@@ -14,6 +14,9 @@ otherLanguages:
   - text: 繁體中文版
     lang: zh-TW
     path: https://andy23512.github.io/blog-zh-tw/tangent-的-charachorder-裝置喚醒問題相關資訊收集/
+  - text: 日本語版
+    lang: ja
+    path: https://andy23512.github.io/blog-ja/tangent-による-charachorder-デバイスのスリープ復帰問題に関する情報まとめ/
 hackMDUrl: https://hackmd.io/@andy23512/rkCYCKyV-x
 ---
 ## TL;DR

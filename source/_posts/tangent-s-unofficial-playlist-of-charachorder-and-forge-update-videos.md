@@ -2,7 +2,7 @@
 title: Tangent's UNOFFICIAL Playlist of CharaChorder and Forge Update Videos
 description: Tangent made a video playlist for the CharaChorder and Forge update videos. This is the note for the video playlist.
 date: 2024-07-30T07:30:32.769Z
-updated: 2026-11-14T23:48:50.037Z
+updated: 2026-11-28T09:57:22.088Z
 categories: [Note, Resource]
 alias:
   - /2024/07/28/tangent-s-unofficial-playlist-of-charachorder-and-forge-update-videos/
@@ -14,6 +14,9 @@ otherLanguages:
   - text: 繁體中文版
     lang: zh-TW
     path: https://andy23512.github.io/blog-zh-tw/tangent-的-charachorder-和-forge-更新影片非官方播放清單/
+  - text: 日本語版
+    lang: ja
+    path: https://andy23512.github.io/blog-ja/tangent-による-charachorder・forge-アップデート動画の非公式プレイリスト/
 hackMDUrl: https://hackmd.io/@andy23512/B1WsLGLYC
 ---
 ## YouTube Playlists
@@ -48,7 +51,7 @@ hackMDUrl: https://hackmd.io/@andy23512/B1WsLGLYC
 
 - [CharaChorder's YouTube channel](https://www.youtube.com/@CharaChorder)
 - [CharaChorder CEO's YouTube channel](https://www.youtube.com/@crash-often)
-- [CharaChorder's FaceBook](https://www.facebook.com/CharaChorder)
+- [CharaChorder's Facebook](https://www.facebook.com/CharaChorder)
 - [CharaChorder's Instagram](https://www.instagram.com/charachorder/)
 - [CharaChorder CEO's LinkedIn](https://www.linkedin.com/in/rileykeen/)
 - [CharaChorder CEO's TikTok](https://www.tiktok.com/@rileyfordkeen)

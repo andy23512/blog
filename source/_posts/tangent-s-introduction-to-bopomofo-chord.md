@@ -2,7 +2,7 @@
 title: Tangent's Introduction to Bopomofo Chord
 description: Tangent explains what is Bopomofo Chord in this article.
 date: 2024-09-14T00:50:39.253Z
-updated: 2024-11-28T16:05:59.621Z
+updated: 2026-11-28T07:54:57.326Z
 categories: [Article, Language]
 alias:
   - /2024/09/12/tangent-s-introduction-to-bopomofo-chord/
@@ -14,6 +14,9 @@ otherLanguages:
   - text: 繁體中文版
     lang: zh-TW
     path: https://andy23512.github.io/blog-zh-tw/tangent-對注音和弦的介紹/
+  - text: 日本語版
+    lang: ja
+    path: https://andy23512.github.io/blog-ja/tangent-による注音和音紹介/
 hackMDUrl: https://hackmd.io/@andy23512/rywyCLGa0
 ---
 ## Preface
@@ -24,7 +27,7 @@ I found that it's quite hard to search things on the internet with English about
 
 According to [Wikipedia](https://en.wikipedia.org/wiki/Bopomofo), Bopomofo is a transliteration system for Standard Chinese and other Sinitic languages. It's used to transcribe all possible sounds in Mandarin, i.e., the sound of every Chinese character can be described by Bopomofo.
 
-For example, `你好` (Hello in English) has two Chinese characters. The Bopomofo of `你` here is `ㄋㄧˇ`, and the Bopomofo of `好` here is `ㄏㄠˇ`. (Same Chinese character may have different pronciations at different places.)
+For example, `你好` (Hello in English) has two Chinese characters. The Bopomofo of `你` here is `ㄋㄧˇ`, and the Bopomofo of `好` here is `ㄏㄠˇ`. (Same Chinese character may have different pronunciations at different places.)
 
 There are three kinds of Bopomofo symbols, consonants, medials and rhymes. The Bopomofo of a Chinese character has at most one consonant, one medial and one rhyme, and it must have a tone.
 

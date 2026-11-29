@@ -14,6 +14,9 @@ otherLanguages:
   - text: 繁體中文版
     lang: zh-TW
     path: https://andy23512.github.io/blog-zh-tw/tangent-的最新和弦列表/
+  - text: 日本語版
+    lang: ja
+    path: https://andy23512.github.io/blog-ja/tangent-の最新和音一覧/
 hackMDUrl: https://hackmd.io/@andy23512/BJ-I7kx0T
 ---
 {% blockquote %}

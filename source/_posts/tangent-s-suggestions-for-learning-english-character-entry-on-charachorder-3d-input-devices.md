@@ -14,6 +14,9 @@ otherLanguages:
   - text: 繁體中文版
     lang: zh-TW
     path: https://andy23512.github.io/blog-zh-tw/tangent-對學習使用-charachorder-3d-輸入裝置英打（逐字輸入）的建議/
+  - text: 日本語版
+    lang: ja
+    path: https://andy23512.github.io/blog-ja/tangent-による-charachorder-3d-入力デバイスでの英語の文字入力の学習に関するおすすめ/
 hackMDUrl: https://hackmd.io/@andy23512/Sy6XveeBgx
 ---
 ![learning-stages](/blog/images/ryyetcVAGg.png)

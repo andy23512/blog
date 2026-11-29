@@ -14,6 +14,9 @@ otherLanguages:
   - text: 繁體中文版
     lang: zh-TW
     path: https://andy23512.github.io/blog-zh-tw/tangent-的-charachorder-秘訣收集/
+  - text: 日本語版
+    lang: ja
+    path: https://andy23512.github.io/blog-ja/tangent-の-charachorder-tips-集/
 hackMDUrl: https://hackmd.io/@andy23512/HJvCHdEWZl
 ---
 ## Preface

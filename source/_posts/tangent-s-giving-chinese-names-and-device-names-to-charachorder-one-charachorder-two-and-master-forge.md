@@ -14,6 +14,9 @@ otherLanguages:
   - text: 繁體中文版
     lang: zh-TW
     path: https://andy23512.github.io/blog-zh-tw/tangent-為-charachorder-one、charachorder-two-和-master-forge-取名字/
+  - text: 日本語版
+    lang: ja
+    path: https://andy23512.github.io/blog-ja/tangent-による-charachorder-one・charachorder-two・master-forge-への台湾国語名とデバイス名の命名/
 hackMDUrl: https://hackmd.io/@andy23512/SJlMDilFA
 ---
 ## Preface

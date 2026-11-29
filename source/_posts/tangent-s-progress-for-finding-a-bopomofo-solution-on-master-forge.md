@@ -2,7 +2,7 @@
 title: Tangent's progress for finding a Bopomofo solution on Master Forge 
 description: Tangent shares his progress for finding ways to use Bopomofo input method on Master Forge in this article.
 date: 2024-03-28T15:10:24.828Z
-updated: 2026-09-20T07:36:51.631Z
+updated: 2026-11-28T04:48:13.557Z
 categories: [Article, Layout]
 alias:
   - /2024/03/26/tangent-s-progress-for-finding-a-bopomofo-solution-on-master-forge/
@@ -14,6 +14,9 @@ otherLanguages:
   - text: 繁體中文版
     lang: zh-TW
     path: https://andy23512.github.io/blog-zh-tw/tangent-尋找在-master-forge-上的注音輸入方式的歷程/
+  - text: 日本語版
+    lang: ja
+    path: https://andy23512.github.io/blog-ja/master-forge-で注音入力の解決策を探る-tangent-の取り組み/
 hackMDUrl: https://hackmd.io/@andy23512/r1tvdWQ1R
 ---
 ## (Not used) Approach 1: Adaptation from TanChord 41 Bopomofo
@@ -159,11 +162,11 @@ I can't use 3D presses on CC1 because they require much force to use, and my wea
 
 The five pairs of Bopomofo symbols that are at the same keys on the TanChord 36 layout are:
 
-`ㄍ-ㄐ`, `ㄎ-ㄑ`, `ㄏ-Ｔ`, `ㄜ-ㄝ`, `ㄥ-ㄦ`
+`ㄍ-ㄐ`, `ㄎ-ㄑ`, `ㄏ-ㄒ`, `ㄜ-ㄝ`, `ㄥ-ㄦ`
 
 IME needs to have a rule to decide which symbol to use in these pairs.
 
-#### Rule for `ㄍ-ㄐ`, `ㄎ-ㄑ`, `ㄏ-Ｔ`, `ㄜ-ㄝ`
+#### Rule for `ㄍ-ㄐ`, `ㄎ-ㄑ`, `ㄏ-ㄒ`, `ㄜ-ㄝ`
 
 If we look into the combination of the first four pairs, we would discover that:
 

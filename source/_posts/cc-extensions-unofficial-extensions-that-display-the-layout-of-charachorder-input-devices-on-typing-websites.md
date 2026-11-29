@@ -2,7 +2,7 @@
 title: CC Extensions - unofficial extensions that display the layout of CharaChorder input devices on typing websites
 description: Tangent introduces CC Extensions, a set of unofficial browser extensions he developed. They can display the layout of CharaChorder input devices on Keybr, Monkeytype and 10FastFingers.
 date: 2025-10-19T10:02:03.861Z
-updated: 2026-10-08T00:31:56.764Z
+updated: 2026-11-28T07:17:30.612Z
 categories: [Article, Creation]
 alias:
   - /2025/10/17/cc-extensions-unofficial-extensions-that-display-the-layout-of-charachorder-input-devices-on-typing-websites/
@@ -15,10 +15,13 @@ otherLanguages:
   - text: 繁體中文版
     lang: zh-TW
     path: https://andy23512.github.io/blog-zh-tw/cc-extensions-能使打字網站顯示-charachorder-輸入裝置的鍵盤佈局的非官方瀏覽器擴充套件們/
+  - text: 日本語版
+    lang: ja
+    path: https://andy23512.github.io/blog-ja/cc-extensions-タイピングサイト上に-charachorder-入力デバイスのレイアウトを表示する非公式拡張機能/
 hackMDUrl: https://hackmd.io/@andy23512/ByE7wEMCle
 ---
 {% blockquote %}
-:information_source: Disclaimer: These extensions are not affiliated, associated, authorized, endorsed by, or in any way officially connected with CharaChorder, Keybr or Monkeytype.
+:information_source: Disclaimer: These extensions are not affiliated, associated, authorized, endorsed by, or in any way officially connected with CharaChorder, Keybr, Monkeytype or 10FastFingers.
 {% endblockquote %}
 
 ## Link
@@ -91,7 +94,7 @@ To address this, I designed a second logo (and now current). This new logo featu
 
 ![icon-128](/blog/images/r1QCPP31Zx.png)
 
-For the Monkeytype CC Extension and 10FastFingers, I created a similar one with their theme.
+For Monkeytype and 10FastFingers, I created a similar one with their theme.
 
 ![icon-128](/blog/images/SJyL5eRy-e.png)
 

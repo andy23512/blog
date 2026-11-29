@@ -14,6 +14,9 @@ otherLanguages:
   - text: 繁體中文版
     lang: zh-TW
     path: https://andy23512.github.io/blog-zh-tw/tangent-的-charachorder-one、charachorder-two-和-master-forge-使用歷程/
+  - text: 日本語版
+    lang: ja
+    path: https://andy23512.github.io/blog-ja/tangent-の-charachorder-one・charachorder-two・master-forge-体験記/
 hackMDUrl: https://hackmd.io/@andy23512/BkUQx7uU2
 ---
 ## 1. How I Meet CharaChorder One (CC1)

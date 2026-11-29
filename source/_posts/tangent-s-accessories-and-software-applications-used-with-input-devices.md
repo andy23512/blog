@@ -14,6 +14,9 @@ otherLanguages:
   - text: 繁體中文版
     lang: zh-TW
     path: https://andy23512.github.io/blog-zh-tw/tangent-的輸入裝置周邊配件和軟體應用程式/
+  - text: 日本語版
+    lang: ja
+    path: https://andy23512.github.io/blog-ja/tangent-が入力デバイスと併用しているアクセサリーとソフトウェア/
 hackMDUrl: https://hackmd.io/@andy23512/HyY_ewOByl
 ---
 ## Accessories

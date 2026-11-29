@@ -14,6 +14,9 @@ otherLanguages:
   - text: 繁體中文版
     lang: zh-TW
     path: https://andy23512.github.io/blog-zh-tw/tangent-對學習使用-charachorder-輸入裝置英文和弦輸入的建議/
+  - text: 日本語版
+    lang: ja
+    path: https://andy23512.github.io/blog-ja/tangent-による-charachorder-デバイスでの英語和音入力学習に関するおすすめ/
 hackMDUrl: https://hackmd.io/@andy23512/SkNOUJQ8-x
 ---
 ## 0. Prerequisites

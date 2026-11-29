@@ -14,6 +14,9 @@ otherLanguages:
   - text: 繁體中文版
     lang: zh-TW
     path: https://andy23512.github.io/blog-zh-tw/tanchord-code-library-tccl-語言參考文件/
+  - text: 日本語版
+    lang: ja
+    path: https://andy23512.github.io/blog-ja/tanchord-code-library-tccl-言語リファレンス/
 hackMDUrl: https://hackmd.io/@andy23512/B13nameb-e
 ---
 ## Introduction

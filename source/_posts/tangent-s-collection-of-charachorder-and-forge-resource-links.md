@@ -14,6 +14,9 @@ otherLanguages:
   - text: 繁體中文版
     lang: zh-TW
     path: https://andy23512.github.io/blog-zh-tw/tangent-的-charachorder-和-forge-資源連結收集/
+  - text: 日本語版
+    lang: ja
+    path: https://andy23512.github.io/blog-ja/tangent-による-charachorder-と-forge-のリソースリンク集/
 hackMDUrl: https://hackmd.io/@andy23512/HJWXq3-Z2
 ---
 {% blockquote %}

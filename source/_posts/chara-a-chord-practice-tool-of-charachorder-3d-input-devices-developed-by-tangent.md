@@ -14,6 +14,9 @@ otherLanguages:
   - text: 繁體中文版
     lang: zh-TW
     path: https://andy23512.github.io/blog-zh-tw/chara-常陳四-tangent-所開發的-charachorder-3d-輸入裝置和弦練習工具/
+  - text: 日本語版
+    lang: ja
+    path: https://andy23512.github.io/blog-ja/chara-カラ-tangent-が開発した-charachorder-3d-入力デバイス向けの和音練習ツール/
 hackMDUrl: https://hackmd.io/@andy23512/SkWQUWUGMg
 ---
 {% blockquote %}

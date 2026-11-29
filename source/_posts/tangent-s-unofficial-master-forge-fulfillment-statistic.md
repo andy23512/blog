@@ -14,6 +14,9 @@ otherLanguages:
   - text: 繁體中文版
     lang: zh-TW
     path: https://andy23512.github.io/blog-zh-tw/tangent-的非官方-master-forge-訂單履行統計/
+  - text: 日本語版
+    lang: ja
+    path: https://andy23512.github.io/blog-ja/tangent-による非公式-master-forge-出荷状況統計/
 hackMDUrl: https://hackmd.io/@andy23512/ry6WLYYLkl
 ---
 {% blockquote %}

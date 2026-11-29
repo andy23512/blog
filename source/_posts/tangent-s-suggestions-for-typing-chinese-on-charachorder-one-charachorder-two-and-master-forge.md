@@ -2,7 +2,7 @@
 title: Tangent's suggestions for typing Chinese on CharaChorder One, CharaChorder Two and Master Forge
 description: Tangent shares his suggestions for typing Chinese on CharaChorder One, CharaChorder Two and Master Forge.
 date: 2024-07-16T09:53:09.745Z
-updated: 2025-02-19T11:27:42.634Z
+updated: 2026-11-28T08:20:39.529Z
 categories: [Article, Language]
 alias:
   - /2024/07/14/tangent-s-suggestions-for-typing-chinese-on-charachorder-one-charachorder-two-and-master-forge/
@@ -14,6 +14,9 @@ otherLanguages:
   - text: 繁體中文版
     lang: zh-TW
     path: https://andy23512.github.io/blog-zh-tw/tangent-對在-charachorder-one、charachorder-two-或-master-forge-上打中文的建議/
+  - text: 日本語版
+    lang: ja
+    path: https://andy23512.github.io/blog-ja/tangent-による-charachorder-one・charachorder-two・master-forge-での中国語や台湾国語入力のおすすめ/
 hackMDUrl: https://hackmd.io/@andy23512/Hy0-7a7dA
 ---
 ## TL;DR
@@ -113,5 +116,5 @@ For example, under Pinyin input method, you can assign the 1~5 keys to the A1 la
 
 Another example is that you can use a whole layer (such as A3 layer) for your Chinese typing layout, so you can keep A1 layer for English typing. I set up a Standard Bopomofo layout at the A3 layer of my CC1 and CC2, and it is mentioned in the [V2.1 update of the TanChord 36 Bopomofo input method](https://hackmd.io/0NC95sTxTSOwhPaleCynyw#V21).
 
-[^built_in]: **Built-in** here means that the IME is built-in on MacOS and Windows. (It's hard to define built-in for Unix-like system, and it's highly possible to find the corresponding package of some well-known IMEs.)
+[^built_in]: **Built-in** here means that the IME is built-in on macOS and Windows. (It's hard to define built-in for Unix-like system, and it's highly possible to find the corresponding package of some well-known IMEs.)
 [^order]: On some Bopomofo IMEs or Bopomofo layouts, you can input the Bopomofo of a Chinese character out of order. Also they can be input at the same time. I call it Bopomofo chord, and it's called 聲韻並擊 in Chinese. But because different types of Bopomofo symbols aren't separated to different keys on Eten 26 and Hsu Bopomofo, we can't do Bopomofo chord on them.

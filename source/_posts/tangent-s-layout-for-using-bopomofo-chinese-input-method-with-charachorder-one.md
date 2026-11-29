@@ -14,6 +14,9 @@ otherLanguages:
   - text: 繁體中文版
     lang: zh-TW
     path: https://andy23512.github.io/blog-zh-tw/tangent-在-charachorder-one-上的注音輸入鍵盤佈局/
+  - text: 日本語版
+    lang: ja
+    path: https://andy23512.github.io/blog-ja/charachorder-one-で注音入力を行うための-tangent-のレイアウト/
 hackMDUrl: https://hackmd.io/@andy23512/HJRUbUH4n
 ---
 {% blockquote %}
