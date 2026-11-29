@@ -18,6 +18,10 @@ function extractNoteUrlFromGoogleUrl(googleUrl: string): string | null {
   return params.get("q");
 }
 
+function extractNoteUrlFromHref(href: string | undefined): string | null {
+  return href ? extractNoteUrlFromGoogleUrl(href) : null;
+}
+
 const browser = await puppeteer.launch();
 const page = await browser.newPage();
 await page.goto(config.noteTableUrl, { waitUntil: "networkidle2" });
@@ -38,17 +42,26 @@ rows.each((_, row) => {
   if (!siteConfig.noteCategories.includes(category)) {
     return;
   }
-  // Each edition's sheet lists its own note in column 2 and the translated one
-  // in column 4, so the same column indices work for both.
+  // Column 2 holds this edition's own note; every other edition has its own
+  // column, which `siteConfig.otherLanguages[].noteTableColumn` points at.
+  const selfNoteUrl = extractNoteUrlFromHref(cells.eq(2).find("a").attr("href"));
+  if (!selfNoteUrl) {
+    return;
+  }
+  const otherNoteUrls: Record<string, string> = {};
+  for (const { lang, noteTableColumn } of siteConfig.otherLanguages) {
+    const otherNoteUrl = extractNoteUrlFromHref(
+      cells.eq(noteTableColumn).find("a").attr("href"),
+    );
+    if (otherNoteUrl) {
+      otherNoteUrls[lang] = otherNoteUrl;
+    }
+  }
   const data: NoteTableEntry = {
     category,
     subCategory: cells.eq(1).text().trim(),
-    selfNoteUrl: extractNoteUrlFromGoogleUrl(
-      cells.eq(2).find("a").attr("href") as string
-    ) as string,
-    otherNoteUrl: extractNoteUrlFromGoogleUrl(
-      cells.eq(4).find("a").attr("href") as string
-    ) as string,
+    selfNoteUrl,
+    otherNoteUrls,
   };
   noteTableData.push(data);
 });

@@ -8,8 +8,7 @@ import { siteConfig } from "../site.config.js";
 // siteConfig.ogImage; the background photo is res/og-photo.jpg.
 
 const { ogImage } = siteConfig;
-const FONT =
-  "Inter, 'Helvetica Neue', 'PingFang TC', 'Noto Sans CJK TC', sans-serif";
+const FONT = ogImage.fontFamily;
 const GREEN = "#78b13f";
 
 function escapeHtml(s: string): string {

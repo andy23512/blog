@@ -110,6 +110,7 @@ menu:
   sitemap: /sitemap.xml || fa fa-sitemap
   #commonweal: /404/ || fa fa-heartbeat
   繁體中文版: https://andy23512.github.io/blog-zh-tw/ || fa fa-language
+  日本語版: https://andy23512.github.io/blog-ja/ || fa fa-language
 
 # Enable / Disable menu icons / item badges.
 menu_settings:

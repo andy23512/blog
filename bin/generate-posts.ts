@@ -77,13 +77,18 @@ for (const note of notes) {
     skipped++;
     continue;
   }
-  const otherNote = rawNotes.find(
-    (n) => n.publishLink === noteTableEntry.otherNoteUrl,
-  );
-  if (!otherNote) {
-    console.warn(
-      `No ${siteConfig.otherLanguage.lang} note found for note: ${note.title}`,
-    );
+  // Every other edition that has a published note for this one, in the order
+  // `siteConfig.otherLanguages` lists them.
+  const otherLanguages = siteConfig.otherLanguages.flatMap((language) => {
+    const otherNoteUrl = noteTableEntry.otherNoteUrls[language.lang];
+    const otherNote = rawNotes.find((n) => n.publishLink === otherNoteUrl);
+    if (!otherNote) {
+      console.warn(`No ${language.lang} note found for note: ${note.title}`);
+      return [];
+    }
+    return [{ ...language, fileName: slugify(otherNote.title) }];
+  });
+  if (otherLanguages.length === 0) {
     skipped++;
     continue;
   }
@@ -117,11 +122,13 @@ ${[
   ...legacySlugs.map((slug) => `  - /${slug}/`),
 ].join("\n")}
 otherLanguages:
-  - text: ${siteConfig.otherLanguage.text}
-    lang: ${siteConfig.otherLanguage.lang}
-    path: ${siteConfig.otherLanguage.baseUrl}${
-      urlToFileName[noteTableEntry.otherNoteUrl.replace("https://hackmd.io", "")]
-    }/
+${otherLanguages
+  .map(
+    (language) => `  - text: ${language.text}
+    lang: ${language.lang}
+    path: ${language.baseUrl}${language.fileName}/`,
+  )
+  .join("\n")}
 hackMDUrl: ${note.publishLink}
 ---
 ${replaceNoteUrl(

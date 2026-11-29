@@ -18,12 +18,24 @@ function sleep(ms: number) {
 
 async function callHackMdApi<T>(url: string): Promise<T> {
   try {
-    return await fetch(`https://api.hackmd.io/v1${url}`, {
+    const res = await fetch(`https://api.hackmd.io/v1${url}`, {
       headers: {
         Authorization: "Bearer " + token.hackmd,
       },
-    }).then((res) => res.json() as T);
-  } catch {
+    });
+    if (res.status === 429) {
+      console.log("rate limited, retry in 1 min.");
+      await sleep(60 * 1000);
+      return await callHackMdApi(url);
+    }
+    if (!res.ok) {
+      throw new Error(`HackMD API ${url} failed: ${res.status}`);
+    }
+    return (await res.json()) as T;
+  } catch (error) {
+    if (error instanceof Error && error.message.startsWith("HackMD API")) {
+      throw error;
+    }
     console.log("api error, retry in 5 min.");
     await sleep(5 * 60 * 1000);
     return await callHackMdApi(url);
