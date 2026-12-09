@@ -2,7 +2,7 @@
 title: Tangent's Bundle Comparison Note of Master Forge
 description: Tangent collect and compare the content of the Master Forge bundles across different phases.
 date: 2024-10-10T10:59:04.561Z
-updated: 2026-11-29T08:09:17.247Z
+updated: 2026-12-09T01:17:08.801Z
 categories: [Note, Comparison]
 alias:
   - /2024/10/08/tangent-s-bundle-comparison-note-of-master-forge/
@@ -27,7 +27,7 @@ Notice:
 2. The <div class="check"></div> means that the item is included in that bundle for sure.
 3. You could further confirm the contents of any bundle on the Official CharaChorder Discord server if you have any question.
 
-|Item|Pre-KS Preorder|[KS - Basic](https://www.kickstarter.com/projects/charachorder/the-master-forge-a-keyboard-built-for-you/rewards#reward-UmV3YXJkLVVtVjNZWEprTFRFd01URXlNRFV5)|[KS - Premium](https://www.kickstarter.com/projects/charachorder/the-master-forge-a-keyboard-built-for-you/rewards#reward-UmV3YXJkLVVtVjNZWEprTFRFd01ETTVNelEx)|[Post-KS Order - Basic](https://www.charachorder.com/collections/forge-collection/products/master-forge-1)|[Post-KS Order - Premium](https://www.charachorder.com/collections/forge-collection/products/master-forge-premium)|
+|Item|Pre-KS Preorder|[KS - Basic](https://www.kickstarter.com/projects/charachorder/the-master-forge-a-keyboard-built-for-you/rewards#reward-UmV3YXJkLVVtVjNZWEprTFRFd01URXlNRFV5)|[KS - Premium](https://www.kickstarter.com/projects/charachorder/the-master-forge-a-keyboard-built-for-you/rewards#reward-UmV3YXJkLVVtVjNZWEprTFRFd01ETTVNelEx)|Post-KS Order - Basic|Post-KS Order - Premium|
 |-|-|-|-|-|-|
 |Left & Right Digitizers with rubberized keycaps|<div class="check"></div>|<div class="check"></div>|<div class="check"></div>|<div class="check"></div>|<div class="check"></div>|
 |Electrical Bridge Connector|<div class="check"></div>|<div class="check"></div>|<div class="check"></div>|<div class="check"></div>|<div class="check"></div>|

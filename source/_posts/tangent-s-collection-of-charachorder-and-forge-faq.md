@@ -2,7 +2,7 @@
 title: Tangent's Collection of CharaChorder and Forge FAQ
 description: Tangent collect some FAQs and their answers from CharaChorder Discord server in this note, so that is easier for management and copy-paste.
 date: 2024-10-10T10:18:17.622Z
-updated: 2026-11-29T08:09:21.250Z
+updated: 2026-12-09T01:19:05.663Z
 categories: [Note, Resource]
 alias:
   - /2024/10/08/tangent-s-collection-of-charachorder-and-forge-faq/
@@ -37,10 +37,6 @@ Short answer: CC and Forge devices work with other languages just like any other
 Long answer: You could check out <a href="{% post_path tangent-s-explanation-to-the-compatible-languages-of-charachorder-one-charachorder-two-and-master-forge %}">my article about the compatible languages of CC1 and M4G</a>.
 
 ## Master Forge
-
-### Place to Order Master Forge
-
-Users can order from the product page of [Master Forge](https://www.charachorder.com/collections/forge-collection/products/master-forge-1) or [Master Forge Premium](https://www.charachorder.com/collections/forge-collection/products/master-forge-premium).
 
 ### Changes of Bundle Between pre Kickstarter, Kickstarter and post Kickstarter
 
