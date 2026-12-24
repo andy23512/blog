@@ -303,6 +303,88 @@ const emoji = {
   }
 };
 
+// ---------------------------------------------------------------------------
+// Abbreviations (markdown-it-abbr / Markdown Extra syntax):
+//   *[HTML]: Hyper Text Markup Language
+// The definition line renders to nothing; every whole-word occurrence of the
+// abbreviation in the plain text of the document becomes <abbr title="...">.
+// ---------------------------------------------------------------------------
+const abbrDef = {
+  name: 'abbrDef',
+  level: 'block',
+  start(src) {
+    const m = /(?:^|\n)\*\[[^\]\n]+\]:/.exec(src);
+    return m ? m.index + (m[0][0] === '\n' ? 1 : 0) : undefined;
+  },
+  tokenizer(src) {
+    const m = /^\*\[([^\]\n]+)\]:[ \t]*([^\n]*)(?:\n|$)/.exec(src);
+    if (m) {
+      return { type: 'abbrDef', raw: m[0], abbr: m[1], title: m[2].trim() };
+    }
+  },
+  renderer() {
+    return '';
+  }
+};
+
+const escapeHtml = (s) =>
+  s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+const escapeRegExp = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+
+function collectAbbrDefs(tokens, defs) {
+  for (const t of tokens) {
+    if (t.type === 'abbrDef') {
+      if (t.title) defs.set(t.abbr, t.title);
+      continue;
+    }
+    for (const key of ['tokens', 'items']) {
+      if (Array.isArray(t[key])) collectAbbrDefs(t[key], defs);
+    }
+  }
+}
+
+// Replace plain-text tokens containing an abbreviation with raw html tokens.
+function applyAbbrs(tokens, re, defs) {
+  for (let i = 0; i < tokens.length; i++) {
+    const t = tokens[i];
+    if (t.type === 'text' && !Array.isArray(t.tokens)) {
+      re.lastIndex = 0;
+      if (!re.test(t.text)) continue;
+      re.lastIndex = 0;
+      const html = t.text
+        .split(re)
+        // split() with one capture group: odd indexes are the matched abbreviations
+        .map((part, idx) =>
+          idx % 2
+            ? `<abbr title="${escapeHtml(defs.get(part))}">${escapeHtml(part)}</abbr>`
+            : escapeHtml(part)
+        )
+        .join('');
+      tokens[i] = { type: 'html', raw: html, text: html, block: false };
+    } else {
+      for (const key of ['tokens', 'items']) {
+        if (Array.isArray(t[key])) applyAbbrs(t[key], re, defs);
+      }
+      // table cells are not in tokens/items
+      if (t.type === 'table') {
+        t.header.forEach((c) => applyAbbrs(c.tokens, re, defs));
+        t.rows.forEach((row) => row.forEach((c) => applyAbbrs(c.tokens, re, defs)));
+      }
+    }
+  }
+}
+
+function abbreviations(tokens) {
+  const defs = new Map();
+  collectAbbrDefs(tokens, defs);
+  if (!defs.size) return;
+  // Longest first, so "HTML5" wins over "HTML"; ASCII word boundaries only, so
+  // "HTML的" still matches next to CJK text.
+  const names = [...defs.keys()].sort((a, b) => b.length - a.length).map(escapeRegExp);
+  const re = new RegExp(`(?<![A-Za-z0-9_])(${names.join('|')})(?![A-Za-z0-9_])`, 'g');
+  applyAbbrs(tokens, re, defs);
+}
+
 hexo.extend.filter.register('marked:use', function (use) {
   use(markedFootnote({ refMarkers: true, footnoteDivider: true }));
   const quotes = (hexo.config.marked || {}).quotes;
@@ -311,6 +393,7 @@ hexo.extend.filter.register('marked:use', function (use) {
     hooks: {
       processAllTokens(tokens) {
         if (smartypants) walkBlocks(tokens, quotes);
+        abbreviations(tokens);
         return tokens;
       }
     }
@@ -318,7 +401,7 @@ hexo.extend.filter.register('marked:use', function (use) {
 });
 
 hexo.extend.filter.register('marked:extensions', function (extensions) {
-  extensions.push(mark, emoji);
+  extensions.push(mark, emoji, abbrDef);
 });
 
 // ---------------------------------------------------------------------------
