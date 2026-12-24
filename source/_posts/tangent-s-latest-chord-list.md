@@ -2,7 +2,7 @@
 title: Tangent's Latest Chord List
 description: Tangent shares his latest chord list in this article.
 date: 2024-03-14T02:39:04.889Z
-updated: 2026-11-29T08:09:26.775Z
+updated: 2026-12-24T09:56:53.796Z
 categories: [Article, Chord]
 alias:
   - /2024/03/12/tangent-s-latest-chord-list/
@@ -69,7 +69,7 @@ P.S. 3: FSE = Full-stack engineer, CS = customer service
 |e+x|exit|[exit](https://en.wikipedia.org/wiki/Exit_(command)) is a frequently used command for me to exit a shell.|
 |i+n|interface|[`interface`](https://www.typescriptlang.org/docs/handbook/2/everyday-types.html#interfaces) is a frequently used declaration in TypeScript.|
 |p+v|private|[private](https://www.typescriptlang.org/docs/handbook/2/classes.html#private) is a frequently used keyword in TypeScript.|
-|p+e|px|[`px`](https://developer.mozilla.org/en-US/docs/Glossary/CSS_pixel) is a frequently used unit in CSS and is hard to type in characher entry on the default English layout of CC1. (`p` is at right-thumb_1-north and `x` is at right-thumb_2-north)|
+|p+e|px|[`px`](https://developer.mozilla.org/en-US/docs/Glossary/CSS_pixel) is a frequently used unit in CSS and is hard to type in characher entry on the default English layout of CharaChorder. (`p` is at right-thumb_1-north and `x` is at right-thumb_2-north)|
 |r+t|return|`return` is a frequently used keyword in both [`JavaScript/TypeScript`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/return) and [`Python`](https://docs.python.org/3/tutorial/controlflow.html#defining-functions)|
 |u+p|update|"update" is a frequently used word when I write the git commit message.|
 |ㄎ+ㄧ|可以:no_entry_sign:|A frequenctly used word in Chinese. It means "can".|

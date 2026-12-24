@@ -2,7 +2,7 @@
 title: Tangent's Collection of CharaChorder Tips
 description: Tangent collect some tips from himself, CharaChorder Discord server and other related website in this note.
 date: 2025-11-26T12:42:54.546Z
-updated: 2026-11-29T08:09:00.350Z
+updated: 2026-12-24T09:39:57.326Z
 categories: [Note, Resource]
 alias:
   - /2025/11/24/tangent-s-collection-of-charachorder-tips/
@@ -29,7 +29,7 @@ This note collects many CharaChorder tips. Most of them are from the CharaChorde
 
 You can check out <a href="{% post_path tangent-s-suggestions-for-learning-english-character-entry-on-charachorder-3d-input-devices %}#Memorize-device-layout-without-device">the "Memorize device layout without device" section in my article on suggestions for learning character entry</a>.
 
-### Hand placement on CC1/2
+### Hand placement on CharaChorder One/Two (CC1/2)
 
 You can check [this video](https://www.youtube.com/watch?v=GXvsBoK55B8&feature=youtu.be) for guidance on the recommended way of hand placement for CC1 and CC2.
 
@@ -105,7 +105,7 @@ You can check out <a href="{% post_path tangent-s-suggestions-for-learning-engli
 
 ### Alternate space
 
-On the default layout of CC 3D input devices, there are two space keys. Some users alternate between them to increase typing speed. For further details, refer to [the section "Tech: Using both space keys" on this outdated wiki page](https://charachorder.notion.site/Typing-Exercises-a5adbdac10024675820be9f6c74a4994#:~:text=Tech%3A%20Using%20both%20space%20keys).
+On the default layout of CharaChorder (CC) 3D input devices, there are two space keys. Some users alternate between them to increase typing speed. For further details, refer to [the section "Tech: Using both space keys" on this outdated wiki page](https://charachorder.notion.site/Typing-Exercises-a5adbdac10024675820be9f6c74a4994#:~:text=Tech%3A%20Using%20both%20space%20keys).
 
 ### Prevent double letters
 

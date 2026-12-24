@@ -2,7 +2,7 @@
 title: Tangent's explanation to the compatible languages of CharaChorder One, CharaChorder Two and Master Forge
 description: Tangent shares about his explanation why CharaChorder One, CharaChorder Two and Master Forge can support all languages like a normal keyboard. How the same keyboard can support multiple languages upon the OS layout or language setting and how to configure CharaChorder One, CharaChorder Two and Master Forge to work with other layout than QWERTY - US will be explained.
 date: 2024-09-30T16:20:07.484Z
-updated: 2026-11-29T08:14:04.292Z
+updated: 2026-12-24T09:44:28.171Z
 categories: [Article, Language]
 alias:
   - /2024/09/29/tangent-s-explanation-to-the-compatible-languages-of-charachorder-one-charachorder-two-and-master-forge/
@@ -23,7 +23,7 @@ hackMDUrl: https://hackmd.io/@andy23512/B116kIdAC
 
 1. A normal keyboard sends the scancodes of the keystrokes, and the operating system transforms them into the actual characters according to the keyboard layout settings on it. That's how a normal keyboard can support the input languages supported by the operating system.
 
-2. CC1, CC2 and M4G can also support those languages because their way of sending keystrokes is the same as that a normal keyboard does.
+2. CharaChorder One (CC1), CharaChorder Two (CC2) and Master Forge (M4G) can also support those languages because their way of sending keystrokes is the same as that a normal keyboard does.
 
 3. When you want CC1, CC2 or M4G to output a symbol on an OS layout other than `QWERTY - US`, you should set the corresponding symbol (at the same position) on the `QWERTY - US` layout to the key or the chord output.
 
@@ -69,7 +69,7 @@ And so do the OS layouts that need to be used with IME, such as [Standard Bopomo
 
 ## 2. How can one type different languages on CC1, CC2 and M4G?
 
-On CC1, CC2 and M4G (and other CC devices), you can assign characters or actions to any key or any chord output with the [Device Manager](https://charachorder.io/). This only decides the corresponding **scancode** (on the `QWERTY - US` OS layout) that will be sent when the corresponding key or chord is triggered.
+On CC1, CC2 and M4G (and other CharaChorder (CC) devices), you can assign characters or actions to any key or any chord output with the [Device Manager](https://charachorder.io/). This only decides the corresponding **scancode** (on the `QWERTY - US` OS layout) that will be sent when the corresponding key or chord is triggered.
 
 For example, if we assign the characters `1`, `q`, `a`, and `z` to the four directions of a switch on CC1, CC2 or M4G with the Device Manager, similar to the QWERTY example of a normal keyboard, the corresponding scancode will be `1E`, `14`, `04` and `1D`. The process after this is the same as the normal keyboard. The following GIF shows a side-by-side comparison of the process between a normal keyboard and CC1 / CC2 / M4G.
 

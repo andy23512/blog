@@ -2,7 +2,7 @@
 title: Tangent's collection for the information about the waking problem of CharaChorder devices
 description: Tangent collection the information about the waking problem of CharaChorder devices in this note.
 date: 2025-12-29T05:15:49.933Z
-updated: 2026-11-29T08:09:46.931Z
+updated: 2026-12-24T09:31:17.684Z
 categories: [Note, Resource]
 alias:
   - /2025/12/27/tangent-s-collection-for-the-information-about-the-waking-problem-of-charachorder-devices/
@@ -54,14 +54,14 @@ Still actively collecting the related information of this waking-up issue from t
 
 ### Windows
 
-* Windows PC (Windows 10 22H2) with my CC2 (CCOS 3.0.0-gamma.4)
+* Windows PC (Windows 10 22H2) with my CharaChorder Two (CC2) (CCOS 3.0.0-gamma.4)
   * Any keystrokes on my CC2 cannot wake up the PC when the PC is sleeping.
   * My CC2 is not waked up after the PC is waked up, and works again after unpluging and repluging
 
 ### Mac
 
 * On my Mac Mini with the latest MacOS (26 Tahoe), when the computer is sleeping, a keystroke on my CC2 (CCOS 2.1.0) can wake it up without problem.
-* Previously, on my Mac Pro with previous MacOS versions (<=25), the computer could not wake up with any keystrokes on my CC1 or CC2.
+* Previously, on my Mac Pro with previous MacOS versions (<=25), the computer could not wake up with any keystrokes on my CharaChorder One (CC1) or CC2.
 * My MacBook Pro with macOS 26 cannot be woken up by my CC2 with CCOS stable version (CCOS 2.1.0), but can be woken up with CCOS gamma version (CCOS 3.0.0-gamma.4)
 * There are still not enough samples to prove that the issue can be fixed by just upgrading the macOS or upgrading the CCOS.
 

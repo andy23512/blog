@@ -2,7 +2,7 @@
 title: Alnitak - a practice tool of CharaChorder 3D input devices developed by Tangent
 description: Tangent introduces Alnitak, the unofficial practice tool for CharaChorder 3D input devices that he developed, in this article.
 date: 2024-05-01T11:10:38.698Z
-updated: 2026-11-29T08:09:23.782Z
+updated: 2026-12-24T08:56:43.593Z
 categories: [Article, Creation]
 alias:
   - /2024/04/29/alnitak-a-practice-tool-of-charachorder-3d-input-devices-developed-by-tangent/
@@ -81,7 +81,7 @@ As the number of combo increases, the color of the counter will change in the sa
 
 #### Speedometer
 
-A speedometer is a great way to visualize the current speed. The current design of speedometer is the result after collecting some dashboard or speedometer designs relating to a classic racing car anime, [Future GPX Cyber Formula](https://en.wikipedia.org/wiki/Future_GPX_Cyber_Formula), and simplifying it to make it less distractive. Also, the donut sector shape really matches with the shape of the key on CC1's layout.
+A speedometer is a great way to visualize the current speed. The current design of speedometer is the result after collecting some dashboard or speedometer designs relating to a classic racing car anime, [Future GPX Cyber Formula](https://en.wikipedia.org/wiki/Future_GPX_Cyber_Formula), and simplifying it to make it less distractive. Also, the donut sector shape really matches with the shape of the key on the layout view.
 
 The color of the meter chunk and the speed number are also changed in the same way as the color temperature or the stellar color mentioned above.
 

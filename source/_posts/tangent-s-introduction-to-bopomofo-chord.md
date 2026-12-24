@@ -2,7 +2,7 @@
 title: Tangent's Introduction to Bopomofo Chord
 description: Tangent explains what is Bopomofo Chord in this article.
 date: 2024-09-14T00:50:39.253Z
-updated: 2026-11-29T08:06:27.368Z
+updated: 2026-12-24T09:54:16.691Z
 categories: [Article, Language]
 alias:
   - /2024/09/12/tangent-s-introduction-to-bopomofo-chord/
@@ -49,4 +49,4 @@ For example, I can type `ㄋㄧ` and `ㄏㄠ` simultaneously for `你好`. This 
 
 ![未命名](/blog/images/HJHTmufTC.gif)
 
-[^simultaneously]: This "simultaneous" of Bopomofo chord is pretty looser than CC's chord. Actually it doesn't have any timing interval (press/release tolerance) limitation as CC devices. It's just because one can input those three kinds of Bopomofo symbols in any order. Even if one misses or mistypes a symbol in the chord, they could fix it with additional keystrokes without redoing the chords. For example, one tries the `ㄑㄧㄢ` chord but misses the `ㄢ` key, and they can trigger the `ㄢ` key later to fix this. In other word, one can type a word with either full chord, a partial chord + single keystroke(s), or full single keystrokes. It's some sort similar to the "Fluid Chord/Character Entry" of CC devices.
+[^simultaneously]: This "simultaneous" of Bopomofo chord is pretty looser than CharaChorder (CC) chord. Actually it doesn't have any timing interval (press/release tolerance) limitation as CC devices. It's just because one can input those three kinds of Bopomofo symbols in any order. Even if one misses or mistypes a symbol in the chord, they could fix it with additional keystrokes without redoing the chords. For example, one tries the `ㄑㄧㄢ` chord but misses the `ㄢ` key, and they can trigger the `ㄢ` key later to fix this. In other word, one can type a word with either full chord, a partial chord + single keystroke(s), or full single keystrokes. It's some sort similar to the "Fluid Chord/Character Entry" of CC devices.

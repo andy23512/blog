@@ -2,7 +2,7 @@
 title: Tangent's giving Chinese names and device names to CharaChorder One, CharaChorder Two, and Master Forge
 description: Tangent talks about the English and Chinese names he gives to CharaChorder One, CharaChorder Two and Master Forge.
 date: 2024-07-26T04:33:11.558Z
-updated: 2026-11-29T08:09:30.993Z
+updated: 2026-12-24T09:51:11.115Z
 categories: [Article, Creation]
 alias:
   - /2024/07/24/tangent-s-giving-chinese-names-and-device-names-to-charachorder-one-charachorder-two-and-master-forge/
@@ -25,7 +25,7 @@ In my place, if a product that doesn't have an official or general Chinese name,
 
 So in this article, I would explain both the English and Chinese names that I give to the product and my device.
 
-## CharaChorder One and CharaChorder Two
+## CharaChorder One (CC1) and CharaChorder Two (CC2)
 
 For the translation to "CharaChorder", I choose 「流弦」.
 
@@ -56,7 +56,7 @@ Its Chinese name is [「方程」](https://en.wiktionary.org/wiki/%E6%96%B9%E7%A
 ![下載](/blog/images/rk5f2LXX1e.png)[^semi_cursive_script]
 
 
-## Master Forge
+## Master Forge (M4G)
 
 For Master Forge, I translate it to 「匠鍛」. [「匠」](https://en.wiktionary.org/wiki/%E5%8C%A0#Definitions) can mean master, craftsman, artisan or workman. [「鍛」](https://en.wiktionary.org/wiki/%E9%8D%9B#Definitions) can mean forge, temper or refine. Yes, it's a direct translation and already a powerful name in Chinese.
 
@@ -94,11 +94,11 @@ By the way, I would translate the slogan of CharaChorder, "Type at the speed of 
 
 ## Bonus 3: Chinese product names for CharaChorder Lite, CharaChorder X and CCU
 
-### CharaChorder Lite
+### CharaChorder Lite (CCL)
 
-I would translate "CharaChorder Lite" to 「流弦・簡」. [「簡」](https://en.wiktionary.org/wiki/%E7%B0%A1) can mean simple, since the learning curve of CC Lite is less steeper than other CC 3D input devices.
+I would translate "CharaChorder Lite" to 「流弦・簡」. [「簡」](https://en.wiktionary.org/wiki/%E7%B0%A1) can mean simple, since the learning curve of CCL is less steeper than other CharaChorder 3D input devices.
 
-### CharaChorder X
+### CharaChorder X (CCX)
 
 "CharaChorder X" is translated to 「流弦・容」 by me. [「容」](https://en.wiktionary.org/wiki/%E5%AE%B9) can mean "to allow", since CCX is compatible with different keyboards.
 

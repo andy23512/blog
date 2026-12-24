@@ -2,7 +2,7 @@
 title: TanChord Code (TC Code) - an unofficial, experimental code editor for the chord library of CharaChorder device
 description: Tangent introduces TanChord Code (TC Code) in this article. It's an unofficial, experimental editor that allows you to edit the chord library of your CharaChorder device, similar to editing code in a code editor.
 date: 2025-11-23T06:46:22.184Z
-updated: 2026-11-29T08:09:59.317Z
+updated: 2026-12-24T09:00:03.081Z
 categories: [Article, Creation]
 alias:
   - /2025/11/21/tanchord-code-tc-code-an-unofficial-experimental-code-editor-for-the-chord-library-of-charachorder-device/
@@ -50,7 +50,7 @@ This editor allows you to describe the chord library with a format similar to th
 
 ### Reason for making this editor
 
-As I mentioned in <a href="{% post_path tangent-s-usages-of-chording %}">my article about my usage of chords</a>, the CC chords and Bopomofo chords will conflict if they have the same input. It takes much effort to check it every time before adding new chords with impulse chords or device manager, and sometimes I forget to check it. Checking for the duplicated chords is also a hassle.
+As I mentioned in <a href="{% post_path tangent-s-usages-of-chording %}">my article about my usage of chords</a>, the CharaChorder chords and Bopomofo chords will conflict if they have the same input. It takes much effort to check it every time before adding new chords with impulse chords or device manager, and sometimes I forget to check it. Checking for the duplicated chords is also a hassle.
 
 As a software engineer, I had an idea. We can edit our chord library in a code editor, which would do all the necessary checks, like when we write a program. This is how the idea of this editor came out.
 

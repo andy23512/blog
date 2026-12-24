@@ -2,7 +2,7 @@
 title: Tangent's Accessories and Software Applications used with input devices
 description: Tangent shares the accessories and the software applications he uses with his input devices, including keyboards and CharaChorder devices.
 date: 2024-12-24T16:25:20.667Z
-updated: 2026-11-29T08:09:34.853Z
+updated: 2026-12-24T09:03:32.919Z
 categories: [Article, Other]
 alias:
   - /2024/12/23/tangent-s-accessories-and-software-applications-used-with-input-devices/
@@ -23,7 +23,7 @@ hackMDUrl: https://hackmd.io/@andy23512/HyY_ewOByl
 
 ### Hand Protection
 
-As mentioned in <a href="{% post_path tangent-s-progress-for-charachorder-one-charachorder-two-and-master-forge %}#1-How-I-Meet-CharaChorder-One-CC1">my CC1 and CC2 progress article</a>, I had some pain problems on my index fingers and wrists, mainly due to the long-term bad typing habit. To reduce the problem, I bought the half-finger gloves, wrist bands, and finger splint from [Copper Compression](https://www.coppercompression.com/). They do a good job of reducing my pain. Even now, I sometimes use my CC2 with those gloves, and my hands feel twice as comfortable.
+As mentioned in <a href="{% post_path tangent-s-progress-for-charachorder-one-charachorder-two-and-master-forge %}#1-How-I-Meet-CharaChorder-One-CC1">my CharaChorder One (CC1) and CharaChorder Two (CC2) progress article</a>, I had some pain problems on my index fingers and wrists, mainly due to the long-term bad typing habit. To reduce the problem, I bought the half-finger gloves, wrist bands, and finger splint from [Copper Compression](https://www.coppercompression.com/). They do a good job of reducing my pain. Even now, I sometimes use my CC2 with those gloves, and my hands feel twice as comfortable.
 
 ### Keyboard Tray
 
@@ -56,7 +56,7 @@ But Karabiner has some conflicts with CCOS 3.0.0, it will break the capitalizati
 
 #### Input Sources
 
-I have four input sources on my Mac computer. They are ABC (English), Zhuyin (Mac built-in), McBopomofo (with my custom  Bopomofo layout for CC1, CC2, and M4G), and Japanese.
+I have four input sources on my Mac computer. They are ABC (English), Zhuyin (Mac built-in), McBopomofo (with my custom  Bopomofo layout for CC1, CC2, and Master Forge (M4G)), and Japanese.
 
 To quickly switch to a certain input method, I have the following shortcuts. (https://github.com/andy23512/setting-files/blob/7360eae2f7980aa295c99575b98ee1874a448c2b/Shell/init.lua#L224-L263)
 

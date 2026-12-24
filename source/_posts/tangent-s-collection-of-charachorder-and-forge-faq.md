@@ -2,7 +2,7 @@
 title: Tangent's Collection of CharaChorder and Forge FAQ
 description: Tangent collect some FAQs and their answers from CharaChorder Discord server in this note, so that is easier for management and copy-paste.
 date: 2024-10-10T10:18:17.622Z
-updated: 2026-12-09T01:19:05.663Z
+updated: 2026-12-24T09:35:05.820Z
 categories: [Note, Resource]
 alias:
   - /2024/10/08/tangent-s-collection-of-charachorder-and-forge-faq/
@@ -21,7 +21,7 @@ hackMDUrl: https://hackmd.io/@andy23512/HJMlcmSy1l
 ---
 Note: You could also check [the FAQ on the official CharaChorder document](https://docs.charachorder.com/FAQs.html).
 
-## All (Master Forge and CharaChorder One/Two)
+## All (Master Forge (M4G) and CharaChorder One/Two (CC1/2))
 
 ### Design of default layout
 
@@ -29,7 +29,7 @@ https://docs.charachorder.com/Layout.html#design-of-the-layout
 
 ### Layers
 
-CC and Forge devices runs on CCOS, which currently supports 4 layers. (CCOS >= 3.0.0 and device chipset is not M0.)
+CharaChorder (CC) and Forge devices runs on CCOS, which currently supports 4 layers. (CCOS >= 3.0.0 and device chipset is not M0.)
 
 ### Compatible languages 
 
