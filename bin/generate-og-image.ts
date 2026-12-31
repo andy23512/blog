@@ -61,7 +61,10 @@ const html = `<!doctype html><html><head><meta charset="utf-8"><style>
 const browser = await puppeteer.launch();
 const page = await browser.newPage();
 await page.setViewport({ width: 1200, height: 630, deviceScaleFactor: 1 });
-await page.setContent(html, { waitUntil: "networkidle0" });
+// The page has no external resources (the photo is inlined as a data URI), so
+// "load" is enough; "networkidle*" isn't accepted by setContent's typings.
+await page.setContent(html, { waitUntil: "load" });
+await page.evaluate(() => document.fonts.ready);
 await page.screenshot({
   path: "source/images/og-image.jpg",
   type: "jpeg",
